@@ -1,13 +1,21 @@
 #include <stdio.h>
-int main(){
+int main (){
     int i;
-    int array[5];
-    printf("Enter 5 numbers: ");
-    for(i = 0; i < 5; i++){
-        scanf("%d", &array[i]);
+    
+    int numbers[10];
+    int odd = 0, even = 0;
+    printf("Enter 10 numbers: ");
+    for(i = 0; i < 10; i++){
+scanf("%d", &numbers[i]);
+    }
+for(i = 0; i < 10; i++){
+    if(numbers[i] % 2 == 0)
+        even = even + 1;
+     else 
+        odd = odd + 1;
+    
 }
-for(i = 0; i < 5; i++){
-    printf("%d ", array[i]);
-}
+printf("Total even numbers are: %d", even);
+printf("\nTotal odd numbers are: %d", odd);
 return 0;
 }
