@@ -1,21 +1,19 @@
 #include <stdio.h>
-int main (){
+int main(){
     int i;
-    
-    int numbers[10];
-    int odd = 0, even = 0;
-    printf("Enter 10 numbers: ");
-    for(i = 0; i < 10; i++){
-scanf("%d", &numbers[i]);
+    int arr1[5], arr2[5], sumArr[5];
+    printf("Enter 5 elements for the first array: ");
+    for (i = 0; i < 5; i++){
+        scanf("%d", &arr1[i]);
     }
-for(i = 0; i < 10; i++){
-    if(numbers[i] % 2 == 0)
-        even = even + 1;
-     else 
-        odd = odd + 1;
-    
+    printf("Enter 5 elements for the second array: ");
+    for (i = 0; i < 5; i++){
+        scanf("%d", &arr2[i]);    
 }
-printf("Total even numbers are: %d", even);
-printf("\nTotal odd numbers are: %d", odd);
+for(i = 0; i < 5; i++){
+    sumArr[i] = arr1[i] + arr2[i];
+
+printf("sumArr element at index %d is: %d\n", i, sumArr[i]);
+}
 return 0;
-}
+} 
