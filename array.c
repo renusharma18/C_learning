@@ -1,19 +1,19 @@
 #include <stdio.h>
 int main(){
-    int i;
-    int arr1[5], arr2[5], sumArr[5];
-    printf("Enter 5 elements for the first array: ");
-    for (i = 0; i < 5; i++){
-        scanf("%d", &arr1[i]);
+    int arr[2][3], i, j, sum = 0;
+    printf("Enter elements of the 2D array:\n");
+    for(i = 0; i < 2; i++){
+        for(j = 0; j < 3; j++){
+            scanf("%d", &arr[i][j]);
+            } }
+        for(i = 0; i < 2; i++){
+        for(j = 0; j < 3; j++){
+            printf(" %d\t",  arr[i][j]);
+            sum += arr[i][j];
+        }
+        printf("\n");
     }
-    printf("Enter 5 elements for the second array: ");
-    for (i = 0; i < 5; i++){
-        scanf("%d", &arr2[i]);    
-}
-for(i = 0; i < 5; i++){
-    sumArr[i] = arr1[i] + arr2[i];
+    printf("\nSum of all elements in the 2D array: %d\n", sum);
 
-printf("sumArr element at index %d is: %d\n", i, sumArr[i]);
-}
 return 0;
-} 
+}
