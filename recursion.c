@@ -1,15 +1,18 @@
 #include <stdio.h>
-int factorial(int n){
-    if(n ==1 || n==0){
-        return 1;
-    } else {
-        return n * factorial(n-1);
+void display(int n){
+    if(n<1){
+        return;
     }
-}
-int main() {
-    int num;
-    printf("Enter a number to calculate its factorial: ");
-    scanf("%d", &num);
-    printf("Factorial of %d is %d.\n", num, factorial(num));
+    else{
+        printf("%d ", n);
+        display(n-1);
+        printf("%d ", n);
+    }
+    }
+int main(){
+    int n;
+    printf("Enter the number: ");
+    scanf("%d", &n);
+    display(n);
     return 0;
 }

@@ -2,11 +2,11 @@
 #include <stdio.h>
 int sum(int a, int b); //function prototype
 int main(){
-    int a, b;
+    int a, b, s;
     printf("Enter the numbers: ");
     scanf("%d %d", &a, &b);
-    
-    printf("%d", sum(a,b));// function call
+    s = sum(a, b);
+    printf("%d", s);// function call
     return 0;
 
 }

@@ -1,13 +1,16 @@
 //without arguments and with return value
 #include <stdio.h>
-int takeinput(){
-    int i;
-    printf("Enter value of i: ");
-    scanf("%d", &i);
-    return i;
-}
+int sum();
 int main(){
-    int i;
-    i = takeinput();
-    printf("The value of i is: %d", i);
+    int s;
+    s = sum();
+    printf("sum = %d\n", s);
+    return 0;
+}
+int sum(){
+    int a, b, sum = 0;
+    printf("enter two numbers: \n");
+    scanf("%d %d", &a, &b);
+    sum = a + b;
+    return sum;
 }
